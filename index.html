@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AvaTrade - Инфраструктура для профессионалов</title>
+    <style>
+        :root {
+            --bg-color: #0d0d10;
+            --card-bg: #1a1a1f;
+            --accent-red: #E60000;
+            --text-light: #ffffff;
+            --text-dim: #a0a0a5;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .hero-banner {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(45deg, #111, #222);
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 30px rgba(230, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 1px solid rgba(255,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.6;
+            position: absolute;
+        }
+        
+        .hero-content {
+            z-index: 1;
+            text-align: center;
+        }
+
+        .hero-banner h1 {
+            color: var(--text-light);
+            margin: 0;
+            font-size: 32px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+        
+        .hero-banner p {
+            color: var(--accent-red);
+            font-weight: bold;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+        }
+
+        h2.greeting {
+            color: var(--accent-red);
+            margin-bottom: 5px;
+        }
+
+        p.intro {
+            font-size: 16px;
+            color: var(--text-dim);
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 30px 0 15px 0;
+            color: var(--text-light);
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-left: 4px solid var(--accent-red);
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateX(5px);
+            background-color: #202026;
+        }
+
+        .timer-box {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .timer-box h3 {
+            color: var(--text-dim);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        #countdown {
+            background: linear-gradient(135deg, var(--accent-red), #990000);
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(230, 0, 0, 0.4);
+            display: inline-block;
+            width: 100%;
+            box-sizing: border-box;
+            letter-spacing: 2px;
+        }
+
+        .cta-button {
+            display: block;
+            background: var(--accent-red);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 0 20px rgba(230, 0, 0, 0.5);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 20px 0;
+        }
+
+        .cta-button:hover {
+            background: #ff1a1a;
+            box-shadow: 0 0 30px rgba(230, 0, 0, 0.8);
+            transform: translateY(-2px);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(230, 0, 0, 0.2);
+            margin: 20px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .footer-risk {
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        strong {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="hero-banner">
+        <!-- Укажите прямую ссылку на картинку болида F1 или лого AvaTrade -->
+        <img src="https://images.unsplash.com/photo-1541344999736-83eca272498b?q=80&w=2070&auto=format&fit=crop" alt="Formula 1 Background">
+        <div class="hero-content">
+            <h1>AvaTrade</h1>
+            <p>Официальный партнер Aston Martin F1</p>
+        </div>
+    </div>
+
+    <h2 class="greeting">Добрый день!</h2>
+    <p class="intro">
+        Это <strong>Анна Велюс</strong>.<br><br>
+        Мы обсуждали с вами выстраивание системной торговли и риск-менеджмент. Как элитный стратег, я не работаю со случайными площадками. Я подготовила для вас доступ к инфраструктуре институционального уровня — <strong>AvaTrade</strong>.
+    </p>
+
+    <div class="section-title">🏁 Почему AvaTrade — выбор профессионалов:</div>
+    
+    <div class="card">
+        🌍 <strong>Глобальная лицензия</strong> — регуляция в 9 юрисдикциях (включая ЕС, Австралию). Абсолютная защита вашего капитала.
+    </div>
+    <div class="card">
+        🏎 <strong>Партнерство с Aston Martin F1</strong> — скорость исполнения ордеров, технологичность и премиальный статус.
+    </div>
+    <div class="card">
+        🛡 <strong>Защита от ухода в минус</strong> — ваши риски жестко лимитированы, вы физически не можете потерять больше депозита.
+    </div>
+    <div class="card">
+        ⚙️ <strong>1250+ активов</strong> — валюты, акции, индексы, металлы. Всё для грамотной диверсификации портфеля.
+    </div>
+
+    <div class="section-title">🎁 Эксклюзивные условия TradeXplanation:</div>
+    
+    <div class="card" style="border-left-color: #ffd700;">
+        💰 <strong>Бонус +20% на маржу</strong> — доступен строго при депозите от <strong>$300</strong>. Это минимальный порог ликвидности для соблюдения жесткого риск-менеджмента.
+    </div>
+    <div class="card">
+        📊 <strong>Прямой доступ к инфраструктуре</strong> — профессиональная аналитика и макро-сценарии от команды TradeXplanation.
+    </div>
+
+    <div class="timer-box">
+        <h3>⏳ Условия активации маржинального бонуса истекают через:</h3>
+        <div id="countdown">02д 23ч 58м 36с</div>
+    </div>
+
+    <a href="https://ru.avatrade.com/?tag=62581" class="cta-button">🚀 Открыть счет в AvaTrade</a>
+
+    <div class="section-title">🎥 Скорость и надежность мирового уровня:</div>
+    <div class="video-container">
+        <!-- Замените ссылку YouTube на промо AvaTrade x Aston Martin -->
+        <iframe src="https://www.youtube.com/embed/Pj1L78RkEOM?autoplay=0&mute=0&controls=1&rel=0" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="footer-risk">
+        Вы получили это сообщение, так как мы обсуждали инвестиции и трейдинг. Торговля на финансовых рынках сопряжена с рисками.
+    </div>
+</div>
+
+<script>
+    // Настройка таймера на 72 часа от момента открытия (или жесткая дата)
+    let countDownDate = new Date().getTime() + (72 * 60 * 60 * 1000);
+
+    let x = setInterval(function() {
+        let now = new Date().getTime();
+        let distance = countDownDate - now;
+
+        let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        // Форматирование с нулями
+        days = (days < 10) ? "0" + days : days;
+        hours = (hours < 10) ? "0" + hours : hours;
+        minutes = (minutes < 10) ? "0" + minutes : minutes;
+        seconds = (seconds < 10) ? "0" + seconds : seconds;
+
+        document.getElementById("countdown").innerHTML = days + "д " + hours + "ч " + minutes + "м " + seconds + "с";
+
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("countdown").innerHTML = "ПРЕДЛОЖЕНИЕ ИСТЕКЛО";
+        }
+    }, 1000);
+</script>
+
+</body>
+</html>
